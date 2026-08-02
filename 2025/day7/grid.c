@@ -11,6 +11,12 @@ struct grid {
 	c8 *data;
 };
 
+struct grid_i32 {
+	isize width;
+	isize height;
+	i32 *data;
+};
+
 // Struct for storing points
 struct point {
 	isize x;
@@ -53,7 +59,22 @@ struct grid *grid_new(isize width, isize height)
 	if (height < 0) {
 		height = 0;
 	}
-	new_grid->data = panic_if_zero(calloc(1, width * height));
+	new_grid->data = panic_if_zero(calloc(width * height, sizeof(c8)));
+	new_grid->width = width;
+	new_grid->height = height;
+	return new_grid;
+}
+// Allocate a new grid with calloc. Width and height should be positive.
+struct grid_i32 *grid_i32_new(isize width, isize height)
+{
+	struct grid_i32 *new_grid = panic_if_zero(calloc(1, sizeof(struct grid_i32)));
+	if (width < 0) {
+		width = 0;
+	}
+	if (height < 0) {
+		height = 0;
+	}
+	new_grid->data = panic_if_zero(calloc(width * height, sizeof(i32)));
 	new_grid->width = width;
 	new_grid->height = height;
 	return new_grid;
@@ -61,6 +82,13 @@ struct grid *grid_new(isize width, isize height)
 
 // Free freeing and its data
 void grid_free(struct grid *freeing)
+{
+	free(freeing->data);
+	free(freeing);
+}
+
+// Free freeing and its data
+void grid_i32_free(struct grid *freeing)
 {
 	free(freeing->data);
 	free(freeing);

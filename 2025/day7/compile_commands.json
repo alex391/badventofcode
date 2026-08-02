@@ -67,7 +67,7 @@
       "-std=c2x",
       "-ferror-limit",
       "19",
-      "-fmessage-length=127",
+      "-fmessage-length=255",
       "-fgnuc-version=4.2.1",
       "-fskip-odr-check-in-gmf",
       "-fcolor-diagnostics",
@@ -76,11 +76,11 @@
       "-x",
       "c",
       "-o",
-      "/tmp/main-b226dd.o",
+      "/tmp/main-7c9135.o",
       "main.c"
     ],
     "directory": "/home/alex/git/badventofcode/2025/day7",
     "file": "/home/alex/git/badventofcode/2025/day7/main.c",
-    "output": "/tmp/main-b226dd.o"
+    "output": "/tmp/main-7c9135.o"
   }
 ]
