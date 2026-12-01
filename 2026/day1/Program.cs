@@ -3,7 +3,7 @@
 public class Multiset<T>
     where T : notnull
 {
-    private Dictionary<T, int> Data { get; set; } = [];
+    public Dictionary<T, int> Data { get; set; } = [];
 
     public void Add(T value)
     {
@@ -35,9 +35,33 @@ internal static class Program
         using StreamReader reader = new(args[0]);
 
         var text = reader.ReadToEnd();
-        
-        Console.WriteLine(text);
+        var split = text.Split('\n');
 
+        Multiset<int> multiset = new();
+        foreach (var item in split)
+        {
+            if (item.Trim() == string.Empty)
+            {
+                continue;
+            }
+            var parsed = int.Parse(item);
+            multiset.Add(parsed);
+        }
+        
+        // https://stackoverflow.com/a/1332
+
+        var sorted =
+            (from entry in multiset.Data orderby entry.Value descending select entry)
+            .ToList();
+
+        var product = 1;
+        for (var i = 0; i < 3; i++)
+        {
+            product *= sorted[i].Key;
+        }
+
+        Console.WriteLine(product);
+        
         return 0;
     }
 }
