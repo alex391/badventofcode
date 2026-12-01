@@ -51,7 +51,7 @@ internal static class Program
         // https://stackoverflow.com/a/1332
 
         var sorted =
-            (from entry in multiset.Data orderby entry.Value descending select entry)
+            (from entry in multiset.Data orderby entry.Value select entry)
             .ToList();
 
         var product = 1;
