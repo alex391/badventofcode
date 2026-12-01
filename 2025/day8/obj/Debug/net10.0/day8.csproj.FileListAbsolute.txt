@@ -1,0 +1,15 @@
+/home/alex/git/badventofcode/2025/day8/bin/Debug/net10.0/day8
+/home/alex/git/badventofcode/2025/day8/bin/Debug/net10.0/day8.deps.json
+/home/alex/git/badventofcode/2025/day8/bin/Debug/net10.0/day8.runtimeconfig.json
+/home/alex/git/badventofcode/2025/day8/bin/Debug/net10.0/day8.dll
+/home/alex/git/badventofcode/2025/day8/bin/Debug/net10.0/day8.pdb
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.GeneratedMSBuildEditorConfig.editorconfig
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.AssemblyInfoInputs.cache
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.AssemblyInfo.cs
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.csproj.CoreCompileInputs.cache
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.sourcelink.json
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.dll
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/refint/day8.dll
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.pdb
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/day8.genruntimeconfig.cache
+/home/alex/git/badventofcode/2025/day8/obj/Debug/net10.0/ref/day8.dll

@@ -1,0 +1,17 @@
+/home/alex/git/badventofcode/2026/day1/bin/Debug/net11.0/day1
+/home/alex/git/badventofcode/2026/day1/bin/Debug/net11.0/day1.deps.json
+/home/alex/git/badventofcode/2026/day1/bin/Debug/net11.0/day1.runtimeconfig.json
+/home/alex/git/badventofcode/2026/day1/bin/Debug/net11.0/day1.runtimeconfig.dev.json
+/home/alex/git/badventofcode/2026/day1/bin/Debug/net11.0/day1.dll
+/home/alex/git/badventofcode/2026/day1/bin/Debug/net11.0/day1.pdb
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.GeneratedMSBuildEditorConfig.editorconfig
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.AssemblyInfoInputs.cache
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.AssemblyInfo.cs
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.csproj.CoreCompileInputs.cache
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.sourcelink.json
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.dll
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/refint/day1.dll
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.pdb
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.genruntimeconfig.cache
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/ref/day1.dll
+/home/alex/git/badventofcode/2026/day1/obj/Debug/net11.0/day1.csproj.Up2Date
